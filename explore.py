@@ -1,11 +1,16 @@
-# Self-Assessment
-# 1. A boolean filter checks a condition for each row and keeps only the
-#    rows where the condition is True. For example, it can keep only South orders.
-# 2. df["revenue"] returns a Series, which is one-dimensional.
-#    df[["revenue"]] returns a DataFrame, which is two-dimensional.
-#    The difference matters when a method expects a Series or a DataFrame.
-# 3. I would choose pandas because I can run the same script on an updated
-#    CSV without repeating the filtering and sorting steps manually in Excel.
+# Self Assessment
+#
+# 1. A boolean filter can be used to filter on a condition per row.
+#    Only rows that satisfy the condition (True) will be returned.
+#    For example one could filter to only returns for the South.
+#
+# 2. df["revenue"] returns a Series (one dimensional)
+#    df[["revenue"]] returns a DataFrame (two dimensional)
+#    This can be important if a function requires either a DataFrame or a Series.
+#
+# 3. Pandas would be my choice because once I have a new CSV the same
+#    script can be run and it will automatically sort and filter rather
+#    than having to do this in Excel.
 
 import pandas as pd
 
